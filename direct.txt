@@ -15,12 +15,14 @@ payload:
   - PROCESS-NAME,ThunderVIP.exe,DIRECT
   - PROCESS-NAME,DownloadSDKServer.exe,DIRECT
   - PROCESS-NAME,XLBrowser.exe,DIRECT
+  - PROCESS-NAME,xllite.exe,DIRECT
   - PROCESS-NAME,Thunder,DIRECT
+  - PROCESS-NAME,XLLiveUD.exe,DIRECT
+  - PROCESS-NAME,ThunderEv.exe,DIRECT
   - DOMAIN-SUFFIX,sandai.net,DIRECT
   - DOMAIN-SUFFIX,n0808.com,DIRECT
   - DOMAIN-SUFFIX,xunlei.com,DIRECT
   - DOMAIN-SUFFIX,thunderurl.com,DIRECT
-
   - DOMAIN-SUFFIX,cn.bing.com
   - DOMAIN-SUFFIX,rewards.bing.com
   - DOMAIN-SUFFIX,www.bing.com
